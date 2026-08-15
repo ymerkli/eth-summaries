@@ -1,3 +1,5 @@
+
+
 # ETH summaries
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
@@ -31,7 +33,6 @@ The main focus of my studies is secure and reliable systems and machine learning
 | Network Security                                     | AS19     | [:globe_with_meridians:](https://netsec.ethz.ch/courses/netsec-2019/)                                | :heavy_check_mark:       |
 | Principles of Distributed Computing                  | SS20     | [:globe_with_meridians:](https://disco.ethz.ch/courses/podc/)                                        | :heavy_check_mark:       |
 | Probabilistic Artificial Intelligence                | AS20     | [:globe_with_meridians:](https://las.inf.ethz.ch/pai-f20)                                            | :heavy_check_mark:       |
-| Program Analysis for System Security and Reliability | SS20     | [:globe_with_meridians:](https://eth-sri.github.io/teaching/pass2020)                                | :heavy_multiplication_x: |
+| Program Analysis for System Security and Reliability | SS20     | [:globe_with_meridians:](https://eth-sri.github.io/teaching/pass2020)                                | :heavy_check_mark:       |
 | Reliable and Interpretable Artificial Intelligence   | AS20     | [:globe_with_meridians:](https://www.sri.inf.ethz.ch/teaching/riai2020)                              | :heavy_check_mark:       |
 | System Security                                      | AS20     | [:globe_with_meridians:](https://syssec.ethz.ch/education/system_security/system_security_as20.html) | :heavy_check_mark:       |
-
